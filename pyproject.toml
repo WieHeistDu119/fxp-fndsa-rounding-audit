@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fxp-fndsa-audit"
+version = "0.1.0"
+description = "Static verification toolkit for fixed-point Falcon signing"
+requires-python = ">=3.10"
+
+[project.scripts]
+fxp-fndsa-audit = "fxp_fndsa_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fxp_fndsa_audit*"]
+
+[tool.setuptools.package-data]
+fxp_fndsa_audit = ["stubs/Crypto/Hash/SHAKE256.py"]
